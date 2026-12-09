@@ -124,3 +124,14 @@ jobs:
           name: xnu-kernel
           path: out/
           if-no-files-found: warn
+
+      - name: Debug patch contexts
+        if: always()
+        working-directory: dxb
+        run: |
+          echo "=== machine_routines"
+          grep -n -B4 -A12 "nonspeculative_timebase(void)" xnu/osfmk/arm64/machine_routines.c || true
+          echo "=== A5XELTEGPU.cpp 60-90"
+          sed -n '60,90p' xnu/iokit/Kernel/arm/A5XELTEGPU.cpp || true
+          echo "=== SweetCPU.cpp 15-35"
+          sed -n '15,35p' xnu/iokit/Kernel/arm/SweetCPU.cpp || true
