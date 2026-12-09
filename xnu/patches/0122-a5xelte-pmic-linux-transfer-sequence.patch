@@ -1,6 +1,6 @@
-diff --git a/xnu/bsd/dev/a5xelte_touch.c b/xnu/bsd/dev/a5xelte_touch.c
---- a/xnu/bsd/dev/a5xelte_touch.c
-+++ b/xnu/bsd/dev/a5xelte_touch.c
+diff --git a/bsd/dev/a5xelte_touch.c b/bsd/dev/a5xelte_touch.c
+--- a/bsd/dev/a5xelte_touch.c
++++ b/bsd/dev/a5xelte_touch.c
 @@ -20,7 +20,6 @@
  static vm_offset_t a5_touch_bus;
  static vm_offset_t a5_touch_alive;
